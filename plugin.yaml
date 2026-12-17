@@ -1,0 +1,12 @@
+name: pii-masker
+version: "0.1.0"
+description: "Local PII masking for Hermes model requests using Ollama"
+provides_hooks:
+  - transform_llm_output
+provides_middleware:
+  - llm_request
+requires_env:
+  - PII_MASKER_OLLAMA_MODEL
+  - PII_MASKER_OLLAMA_URL
+  - PII_MASKER_MAPPING_DIR
+  - PII_MASKER_FAIL_CLOSED
